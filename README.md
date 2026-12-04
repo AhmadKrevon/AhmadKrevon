@@ -42,9 +42,6 @@ Most of this is in private repos because businesses depend on it. Screenshots an
 
 ### Open source
 
-<a href="https://github.com/Krevon-Studios/Krevon-Station"><img src="assets/work/krevon-station.jpg" width="100%" alt="Krevon Station: a Dynamic Island for Windows, open source"></a>
-
-- [**Krevon Station**](https://github.com/Krevon-Studios/Krevon-Station): a Dynamic Island for Windows, written in C++.
 - [**GodotHub**](https://github.com/RykoTheDev/GodotHub): 11 merged pull requests to a project launcher for the Godot engine.
 
 ### Games from Krevon Studios
@@ -58,8 +55,8 @@ Abyss Occult, our first game, is a psychological horror game with a free demo on
 ### What I work with
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs%2Creact%2Cnodejs%2Cpython%2Cpostgres%2Cprisma%2Cmysql%2Cdocker%2Ctailwind%2Ccpp%2Cunity&theme=dark&perline=12">
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,python,postgres,prisma,mysql,docker,tailwind,cpp,unity&theme=light&perline=12" alt="TypeScript, Next.js, React, Node.js, Python, PostgreSQL, Prisma, MySQL, Docker, Tailwind CSS, C++, Unity">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs%2Creact%2Cnodejs%2Cpython%2Cpostgres%2Cprisma%2Cmysql%2Cdocker%2Ctailwind%2Ccs%2Cunity&theme=dark&perline=12">
+  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,python,postgres,prisma,mysql,docker,tailwind,cs,unity&theme=light&perline=12" alt="TypeScript, Next.js, React, Node.js, Python, PostgreSQL, Prisma, MySQL, Docker, Tailwind CSS, C#, Unity">
 </picture>
 
 Plus OpenAI, Stripe, PlayCanvas and Phaser.
