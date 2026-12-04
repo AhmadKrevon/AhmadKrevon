@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="1,377 contributions in the last year. Longest streak 22 days. Busiest day Oct 20 with 70.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="1,135 contributions in the last year. Longest streak 15 days. Busiest day Oct 20 with 70.">
 <defs>
 <pattern id="minor" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="rgba(170,205,250,0.09)" stroke-width="1"/></pattern>
 <pattern id="major" width="150" height="150" patternUnits="userSpaceOnUse"><path d="M150 0H0V150" fill="none" stroke="rgba(170,205,250,0.2)" stroke-width="1.5"/></pattern>
@@ -23,9 +23,9 @@ text { font-family: Hand, "Comic Sans MS", cursive; fill: #ece9e4; }
 <g transform="rotate(-0.6 600 220)">
 <rect x="40" y="34" width="1120" height="376" rx="6" fill="#18171c" stroke="rgba(236,233,228,0.1)" filter="url(#lift)"/>
 <path d="M530 18l6 4 6-4 116 0 6 5 6-5v34l-6-4-6 4h-116l-6-5-6 5z" fill="rgba(255,255,255,0.22)" transform="rotate(3 600 34)"/>
-<text class="title" x="76" y="96">1,377 contributions in the last year</text>
+<text class="title" x="76" y="96">1,135 contributions in the last year</text>
 <text class="pencil" x="76" y="130">most of them in private repos, for the businesses that run on them</text>
-<text class="pencil" x="1120" y="90" text-anchor="end">longest streak: 22 days</text>
+<text class="pencil" x="1120" y="90" text-anchor="end">longest streak: 15 days</text>
 <text class="pencil" x="1120" y="120" text-anchor="end">on a 3-day streak right now</text>
 <text class="small" x="159" y="174">Dec</text>
 <text class="small" x="235" y="174">Jan</text>
@@ -42,8 +42,8 @@ text { font-family: Hand, "Comic Sans MS", cursive; fill: #ece9e4; }
 <text class="small" x="126" y="217" text-anchor="end">Mon</text>
 <text class="small" x="126" y="255" text-anchor="end">Wed</text>
 <text class="small" x="126" y="293" text-anchor="end">Fri</text>
-<g transform="rotate(-5.0 147.5 193.5)"><rect class="mark" style="animation-delay:0.000s" x="140" y="186" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
-<g transform="rotate(4.2 147.5 212.5)"><rect class="mark" style="animation-delay:0.030s" x="140" y="205" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(-5.0 147.5 193.5)"><rect class="mark" style="animation-delay:0.000s" x="140" y="186" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
+<g transform="rotate(4.2 147.5 212.5)"><rect class="mark" style="animation-delay:0.030s" x="140" y="205" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-4.4 147.5 231.5)"><rect class="mark" style="animation-delay:0.060s" x="140" y="224" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(0.6 147.5 250.5)"><rect class="mark" style="animation-delay:0.090s" x="140" y="243" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-1.3 147.5 269.5)"><rect class="mark" style="animation-delay:0.120s" x="140" y="262" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
@@ -105,24 +105,24 @@ text { font-family: Hand, "Comic Sans MS", cursive; fill: #ece9e4; }
 <g transform="rotate(-3.3 299.5 269.5)"><rect class="mark" style="animation-delay:0.296s" x="292" y="262" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-4.2 299.5 288.5)"><rect class="mark" style="animation-delay:0.326s" x="292" y="281" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(3.1 299.5 307.5)"><rect class="mark" style="animation-delay:0.356s" x="292" y="300" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(-4.8 318.5 193.5)"><rect class="mark" style="animation-delay:0.198s" x="311" y="186" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(-4.8 318.5 193.5)"><rect class="mark" style="animation-delay:0.198s" x="311" y="186" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-4.1 318.5 212.5)"><rect class="mark" style="animation-delay:0.228s" x="311" y="205" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-4.2 318.5 231.5)"><rect class="mark" style="animation-delay:0.258s" x="311" y="224" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(1.0 318.5 250.5)"><rect class="mark" style="animation-delay:0.288s" x="311" y="243" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-2.6 318.5 269.5)"><rect class="mark" style="animation-delay:0.318s" x="311" y="262" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-1.1 318.5 288.5)"><rect class="mark" style="animation-delay:0.348s" x="311" y="281" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(-1.7 318.5 307.5)"><rect class="mark" style="animation-delay:0.378s" x="311" y="300" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
+<g transform="rotate(-1.7 318.5 307.5)"><rect class="mark" style="animation-delay:0.378s" x="311" y="300" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
 <g transform="rotate(-1.3 337.5 193.5)"><rect class="mark" style="animation-delay:0.220s" x="330" y="186" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(0.1 337.5 212.5)"><rect class="mark" style="animation-delay:0.250s" x="330" y="205" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(-3.3 337.5 231.5)"><rect class="mark" style="animation-delay:0.280s" x="330" y="224" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(-4.7 337.5 250.5)"><rect class="mark" style="animation-delay:0.310s" x="330" y="243" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
-<g transform="rotate(-3.1 337.5 269.5)"><rect class="mark" style="animation-delay:0.340s" x="330" y="262" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
-<g transform="rotate(0.9 337.5 288.5)"><rect class="mark" style="animation-delay:0.370s" x="330" y="281" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(-3.5 337.5 307.5)"><rect class="mark" style="animation-delay:0.400s" x="330" y="300" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
+<g transform="rotate(-3.3 337.5 231.5)"><rect class="mark" style="animation-delay:0.280s" x="330" y="224" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
+<g transform="rotate(-4.7 337.5 250.5)"><rect class="mark" style="animation-delay:0.310s" x="330" y="243" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
+<g transform="rotate(-3.1 337.5 269.5)"><rect class="mark" style="animation-delay:0.340s" x="330" y="262" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
+<g transform="rotate(0.9 337.5 288.5)"><rect class="mark" style="animation-delay:0.370s" x="330" y="281" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
+<g transform="rotate(-3.5 337.5 307.5)"><rect class="mark" style="animation-delay:0.400s" x="330" y="300" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(1.9 356.5 193.5)"><rect class="mark" style="animation-delay:0.242s" x="349" y="186" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(-3.2 356.5 212.5)"><rect class="mark" style="animation-delay:0.272s" x="349" y="205" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(-3.2 356.5 212.5)"><rect class="mark" style="animation-delay:0.272s" x="349" y="205" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-4.6 356.5 231.5)"><rect class="mark" style="animation-delay:0.302s" x="349" y="224" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(2.3 356.5 250.5)"><rect class="mark" style="animation-delay:0.332s" x="349" y="243" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(2.3 356.5 250.5)"><rect class="mark" style="animation-delay:0.332s" x="349" y="243" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-0.7 356.5 269.5)"><rect class="mark" style="animation-delay:0.362s" x="349" y="262" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-4.1 356.5 288.5)"><rect class="mark" style="animation-delay:0.392s" x="349" y="281" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-2.2 356.5 307.5)"><rect class="mark" style="animation-delay:0.422s" x="349" y="300" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
@@ -131,8 +131,8 @@ text { font-family: Hand, "Comic Sans MS", cursive; fill: #ece9e4; }
 <g transform="rotate(-0.2 375.5 231.5)"><rect class="mark" style="animation-delay:0.324s" x="368" y="224" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-1.4 375.5 250.5)"><rect class="mark" style="animation-delay:0.354s" x="368" y="243" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-0.6 375.5 269.5)"><rect class="mark" style="animation-delay:0.384s" x="368" y="262" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(4.3 375.5 288.5)"><rect class="mark" style="animation-delay:0.414s" x="368" y="281" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(3.2 375.5 307.5)"><rect class="mark" style="animation-delay:0.444s" x="368" y="300" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
+<g transform="rotate(4.3 375.5 288.5)"><rect class="mark" style="animation-delay:0.414s" x="368" y="281" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
+<g transform="rotate(3.2 375.5 307.5)"><rect class="mark" style="animation-delay:0.444s" x="368" y="300" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-3.6 394.5 193.5)"><rect class="mark" style="animation-delay:0.286s" x="387" y="186" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(0.3 394.5 212.5)"><rect class="mark" style="animation-delay:0.316s" x="387" y="205" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(2.4 394.5 231.5)"><rect class="mark" style="animation-delay:0.346s" x="387" y="224" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
@@ -141,30 +141,30 @@ text { font-family: Hand, "Comic Sans MS", cursive; fill: #ece9e4; }
 <g transform="rotate(4.3 394.5 288.5)"><rect class="mark" style="animation-delay:0.436s" x="387" y="281" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-3.5 394.5 307.5)"><rect class="mark" style="animation-delay:0.466s" x="387" y="300" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-4.4 413.5 193.5)"><rect class="mark" style="animation-delay:0.308s" x="406" y="186" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(-0.1 413.5 212.5)"><rect class="mark" style="animation-delay:0.338s" x="406" y="205" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(-2.4 413.5 231.5)"><rect class="mark" style="animation-delay:0.368s" x="406" y="224" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(-0.1 413.5 212.5)"><rect class="mark" style="animation-delay:0.338s" x="406" y="205" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
+<g transform="rotate(-2.4 413.5 231.5)"><rect class="mark" style="animation-delay:0.368s" x="406" y="224" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(4.3 413.5 250.5)"><rect class="mark" style="animation-delay:0.398s" x="406" y="243" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-4.2 413.5 269.5)"><rect class="mark" style="animation-delay:0.428s" x="406" y="262" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(-3.3 413.5 288.5)"><rect class="mark" style="animation-delay:0.458s" x="406" y="281" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
-<g transform="rotate(-0.0 413.5 307.5)"><rect class="mark" style="animation-delay:0.488s" x="406" y="300" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
+<g transform="rotate(-3.3 413.5 288.5)"><rect class="mark" style="animation-delay:0.458s" x="406" y="281" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
+<g transform="rotate(-0.0 413.5 307.5)"><rect class="mark" style="animation-delay:0.488s" x="406" y="300" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(3.9 432.5 193.5)"><rect class="mark" style="animation-delay:0.330s" x="425" y="186" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(-1.6 432.5 212.5)"><rect class="mark" style="animation-delay:0.360s" x="425" y="205" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
-<g transform="rotate(0.7 432.5 231.5)"><rect class="mark" style="animation-delay:0.390s" x="425" y="224" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
+<g transform="rotate(-1.6 432.5 212.5)"><rect class="mark" style="animation-delay:0.360s" x="425" y="205" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
+<g transform="rotate(0.7 432.5 231.5)"><rect class="mark" style="animation-delay:0.390s" x="425" y="224" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(2.2 432.5 250.5)"><rect class="mark" style="animation-delay:0.420s" x="425" y="243" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(4.5 432.5 269.5)"><rect class="mark" style="animation-delay:0.450s" x="425" y="262" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
+<g transform="rotate(4.5 432.5 269.5)"><rect class="mark" style="animation-delay:0.450s" x="425" y="262" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-2.9 432.5 288.5)"><rect class="mark" style="animation-delay:0.480s" x="425" y="281" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(1.4 432.5 307.5)"><rect class="mark" style="animation-delay:0.510s" x="425" y="300" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(1.4 432.5 307.5)"><rect class="mark" style="animation-delay:0.510s" x="425" y="300" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(-4.5 451.5 193.5)"><rect class="mark" style="animation-delay:0.352s" x="444" y="186" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-4.7 451.5 212.5)"><rect class="mark" style="animation-delay:0.382s" x="444" y="205" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-0.0 451.5 231.5)"><rect class="mark" style="animation-delay:0.412s" x="444" y="224" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-0.4 451.5 250.5)"><rect class="mark" style="animation-delay:0.442s" x="444" y="243" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(-0.3 451.5 269.5)"><rect class="mark" style="animation-delay:0.472s" x="444" y="262" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(4.2 451.5 288.5)"><rect class="mark" style="animation-delay:0.502s" x="444" y="281" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
-<g transform="rotate(-1.0 451.5 307.5)"><rect class="mark" style="animation-delay:0.532s" x="444" y="300" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(-0.3 451.5 269.5)"><rect class="mark" style="animation-delay:0.472s" x="444" y="262" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
+<g transform="rotate(4.2 451.5 288.5)"><rect class="mark" style="animation-delay:0.502s" x="444" y="281" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(-1.0 451.5 307.5)"><rect class="mark" style="animation-delay:0.532s" x="444" y="300" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
 <g transform="rotate(5.0 470.5 193.5)"><rect class="mark" style="animation-delay:0.374s" x="463" y="186" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
 <g transform="rotate(-2.3 470.5 212.5)"><rect class="mark" style="animation-delay:0.404s" x="463" y="205" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
 <g transform="rotate(2.6 470.5 231.5)"><rect class="mark" style="animation-delay:0.434s" x="463" y="224" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(4.7 470.5 250.5)"><rect class="mark" style="animation-delay:0.464s" x="463" y="243" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
+<g transform="rotate(4.7 470.5 250.5)"><rect class="mark" style="animation-delay:0.464s" x="463" y="243" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(-3.9 470.5 269.5)"><rect class="mark" style="animation-delay:0.494s" x="463" y="262" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-5.0 470.5 288.5)"><rect class="mark" style="animation-delay:0.524s" x="463" y="281" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(2.3 470.5 307.5)"><rect class="mark" style="animation-delay:0.554s" x="463" y="300" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
@@ -172,19 +172,19 @@ text { font-family: Hand, "Comic Sans MS", cursive; fill: #ece9e4; }
 <g transform="rotate(-2.9 489.5 212.5)"><rect class="mark" style="animation-delay:0.426s" x="482" y="205" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(4.3 489.5 231.5)"><rect class="mark" style="animation-delay:0.456s" x="482" y="224" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
 <g transform="rotate(-2.3 489.5 250.5)"><rect class="mark" style="animation-delay:0.486s" x="482" y="243" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(-0.7 489.5 269.5)"><rect class="mark" style="animation-delay:0.516s" x="482" y="262" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(-0.7 489.5 269.5)"><rect class="mark" style="animation-delay:0.516s" x="482" y="262" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
 <g transform="rotate(3.1 489.5 288.5)"><rect class="mark" style="animation-delay:0.546s" x="482" y="281" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(2.7 489.5 307.5)"><rect class="mark" style="animation-delay:0.576s" x="482" y="300" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
-<g transform="rotate(-4.8 508.5 193.5)"><rect class="mark" style="animation-delay:0.418s" x="501" y="186" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
+<g transform="rotate(2.7 489.5 307.5)"><rect class="mark" style="animation-delay:0.576s" x="482" y="300" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
+<g transform="rotate(-4.8 508.5 193.5)"><rect class="mark" style="animation-delay:0.418s" x="501" y="186" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(0.7 508.5 212.5)"><rect class="mark" style="animation-delay:0.448s" x="501" y="205" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
 <g transform="rotate(3.2 508.5 231.5)"><rect class="mark" style="animation-delay:0.478s" x="501" y="224" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(-3.6 508.5 250.5)"><rect class="mark" style="animation-delay:0.508s" x="501" y="243" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
-<g transform="rotate(3.1 508.5 269.5)"><rect class="mark" style="animation-delay:0.538s" x="501" y="262" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(-3.6 508.5 250.5)"><rect class="mark" style="animation-delay:0.508s" x="501" y="243" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
+<g transform="rotate(3.1 508.5 269.5)"><rect class="mark" style="animation-delay:0.538s" x="501" y="262" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
 <g transform="rotate(3.2 508.5 288.5)"><rect class="mark" style="animation-delay:0.568s" x="501" y="281" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
 <g transform="rotate(-3.0 508.5 307.5)"><rect class="mark" style="animation-delay:0.598s" x="501" y="300" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(-0.6 527.5 193.5)"><rect class="mark" style="animation-delay:0.440s" x="520" y="186" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(2.7 527.5 212.5)"><rect class="mark" style="animation-delay:0.470s" x="520" y="205" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(2.7 527.5 231.5)"><rect class="mark" style="animation-delay:0.500s" x="520" y="224" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
+<g transform="rotate(2.7 527.5 212.5)"><rect class="mark" style="animation-delay:0.470s" x="520" y="205" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
+<g transform="rotate(2.7 527.5 231.5)"><rect class="mark" style="animation-delay:0.500s" x="520" y="224" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(3.7 527.5 250.5)"><rect class="mark" style="animation-delay:0.530s" x="520" y="243" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
 <g transform="rotate(-4.2 527.5 269.5)"><rect class="mark" style="animation-delay:0.560s" x="520" y="262" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
 <g transform="rotate(2.2 527.5 288.5)"><rect class="mark" style="animation-delay:0.590s" x="520" y="281" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
@@ -217,32 +217,32 @@ text { font-family: Hand, "Comic Sans MS", cursive; fill: #ece9e4; }
 <g transform="rotate(3.6 603.5 269.5)"><rect class="mark" style="animation-delay:0.648s" x="596" y="262" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
 <g transform="rotate(3.0 603.5 288.5)"><rect class="mark" style="animation-delay:0.678s" x="596" y="281" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
 <g transform="rotate(-0.0 603.5 307.5)"><rect class="mark" style="animation-delay:0.708s" x="596" y="300" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(1.3 622.5 193.5)"><rect class="mark" style="animation-delay:0.550s" x="615" y="186" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
+<g transform="rotate(1.3 622.5 193.5)"><rect class="mark" style="animation-delay:0.550s" x="615" y="186" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
 <g transform="rotate(-3.2 622.5 212.5)"><rect class="mark" style="animation-delay:0.580s" x="615" y="205" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-1.1 622.5 231.5)"><rect class="mark" style="animation-delay:0.610s" x="615" y="224" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(4.7 622.5 250.5)"><rect class="mark" style="animation-delay:0.640s" x="615" y="243" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(4.7 622.5 250.5)"><rect class="mark" style="animation-delay:0.640s" x="615" y="243" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
 <g transform="rotate(-1.6 622.5 269.5)"><rect class="mark" style="animation-delay:0.670s" x="615" y="262" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
 <g transform="rotate(4.7 622.5 288.5)"><rect class="mark" style="animation-delay:0.700s" x="615" y="281" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-0.3 622.5 307.5)"><rect class="mark" style="animation-delay:0.730s" x="615" y="300" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(2.0 641.5 193.5)"><rect class="mark" style="animation-delay:0.572s" x="634" y="186" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(3.3 641.5 212.5)"><rect class="mark" style="animation-delay:0.602s" x="634" y="205" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
-<g transform="rotate(-5.0 641.5 231.5)"><rect class="mark" style="animation-delay:0.632s" x="634" y="224" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(-5.0 641.5 231.5)"><rect class="mark" style="animation-delay:0.632s" x="634" y="224" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
 <g transform="rotate(-4.2 641.5 250.5)"><rect class="mark" style="animation-delay:0.662s" x="634" y="243" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(4.1 641.5 269.5)"><rect class="mark" style="animation-delay:0.692s" x="634" y="262" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
+<g transform="rotate(4.1 641.5 269.5)"><rect class="mark" style="animation-delay:0.692s" x="634" y="262" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
 <g transform="rotate(2.2 641.5 288.5)"><rect class="mark" style="animation-delay:0.722s" x="634" y="281" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
-<g transform="rotate(-0.4 641.5 307.5)"><rect class="mark" style="animation-delay:0.752s" x="634" y="300" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
-<g transform="rotate(-3.6 660.5 193.5)"><rect class="mark" style="animation-delay:0.594s" x="653" y="186" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
+<g transform="rotate(-0.4 641.5 307.5)"><rect class="mark" style="animation-delay:0.752s" x="634" y="300" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
+<g transform="rotate(-3.6 660.5 193.5)"><rect class="mark" style="animation-delay:0.594s" x="653" y="186" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
 <g transform="rotate(1.1 660.5 212.5)"><rect class="mark" style="animation-delay:0.624s" x="653" y="205" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(-3.2 660.5 231.5)"><rect class="mark" style="animation-delay:0.654s" x="653" y="224" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
-<g transform="rotate(0.6 660.5 250.5)"><rect class="mark" style="animation-delay:0.684s" x="653" y="243" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
+<g transform="rotate(-3.2 660.5 231.5)"><rect class="mark" style="animation-delay:0.654s" x="653" y="224" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
+<g transform="rotate(0.6 660.5 250.5)"><rect class="mark" style="animation-delay:0.684s" x="653" y="243" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
 <g transform="rotate(-4.1 660.5 269.5)"><rect class="mark" style="animation-delay:0.714s" x="653" y="262" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(4.7 660.5 288.5)"><rect class="mark" style="animation-delay:0.744s" x="653" y="281" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
+<g transform="rotate(4.7 660.5 288.5)"><rect class="mark" style="animation-delay:0.744s" x="653" y="281" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(1.3 660.5 307.5)"><rect class="mark" style="animation-delay:0.774s" x="653" y="300" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-1.9 679.5 193.5)"><rect class="mark" style="animation-delay:0.616s" x="672" y="186" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
-<g transform="rotate(2.9 679.5 212.5)"><rect class="mark" style="animation-delay:0.646s" x="672" y="205" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
-<g transform="rotate(-3.4 679.5 231.5)"><rect class="mark" style="animation-delay:0.676s" x="672" y="224" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
-<g transform="rotate(-0.3 679.5 250.5)"><rect class="mark" style="animation-delay:0.706s" x="672" y="243" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
-<g transform="rotate(0.8 679.5 269.5)"><rect class="mark" style="animation-delay:0.736s" x="672" y="262" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
+<g transform="rotate(2.9 679.5 212.5)"><rect class="mark" style="animation-delay:0.646s" x="672" y="205" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
+<g transform="rotate(-3.4 679.5 231.5)"><rect class="mark" style="animation-delay:0.676s" x="672" y="224" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
+<g transform="rotate(-0.3 679.5 250.5)"><rect class="mark" style="animation-delay:0.706s" x="672" y="243" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
+<g transform="rotate(0.8 679.5 269.5)"><rect class="mark" style="animation-delay:0.736s" x="672" y="262" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(-3.3 679.5 288.5)"><rect class="mark" style="animation-delay:0.766s" x="672" y="281" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(0.2 679.5 307.5)"><rect class="mark" style="animation-delay:0.796s" x="672" y="300" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-1.3 698.5 193.5)"><rect class="mark" style="animation-delay:0.638s" x="691" y="186" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
@@ -251,12 +251,12 @@ text { font-family: Hand, "Comic Sans MS", cursive; fill: #ece9e4; }
 <g transform="rotate(-2.3 698.5 250.5)"><rect class="mark" style="animation-delay:0.728s" x="691" y="243" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
 <g transform="rotate(3.9 698.5 269.5)"><rect class="mark" style="animation-delay:0.758s" x="691" y="262" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(4.7 698.5 288.5)"><rect class="mark" style="animation-delay:0.788s" x="691" y="281" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
-<g transform="rotate(-0.8 698.5 307.5)"><rect class="mark" style="animation-delay:0.818s" x="691" y="300" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(-0.8 698.5 307.5)"><rect class="mark" style="animation-delay:0.818s" x="691" y="300" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
 <g transform="rotate(-2.3 717.5 193.5)"><rect class="mark" style="animation-delay:0.660s" x="710" y="186" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(-2.9 717.5 212.5)"><rect class="mark" style="animation-delay:0.690s" x="710" y="205" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(3.2 717.5 231.5)"><rect class="mark" style="animation-delay:0.720s" x="710" y="224" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
 <g transform="rotate(3.0 717.5 250.5)"><rect class="mark" style="animation-delay:0.750s" x="710" y="243" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(0.9 717.5 269.5)"><rect class="mark" style="animation-delay:0.780s" x="710" y="262" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
+<g transform="rotate(0.9 717.5 269.5)"><rect class="mark" style="animation-delay:0.780s" x="710" y="262" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(-2.7 717.5 288.5)"><rect class="mark" style="animation-delay:0.810s" x="710" y="281" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(4.9 717.5 307.5)"><rect class="mark" style="animation-delay:0.840s" x="710" y="300" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(-3.9 736.5 193.5)"><rect class="mark" style="animation-delay:0.682s" x="729" y="186" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
@@ -301,11 +301,11 @@ text { font-family: Hand, "Comic Sans MS", cursive; fill: #ece9e4; }
 <g transform="rotate(3.6 831.5 269.5)"><rect class="mark" style="animation-delay:0.912s" x="824" y="262" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
 <g transform="rotate(-1.4 831.5 288.5)"><rect class="mark" style="animation-delay:0.942s" x="824" y="281" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
 <g transform="rotate(-3.1 831.5 307.5)"><rect class="mark" style="animation-delay:0.972s" x="824" y="300" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(-1.7 850.5 193.5)"><rect class="mark" style="animation-delay:0.814s" x="843" y="186" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(-1.7 850.5 193.5)"><rect class="mark" style="animation-delay:0.814s" x="843" y="186" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
 <g transform="rotate(1.1 850.5 212.5)"><rect class="mark" style="animation-delay:0.844s" x="843" y="205" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
 <g transform="rotate(-4.7 850.5 231.5)"><rect class="mark" style="animation-delay:0.874s" x="843" y="224" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
 <g transform="rotate(1.0 850.5 250.5)"><rect class="mark" style="animation-delay:0.904s" x="843" y="243" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(4.7 850.5 269.5)"><rect class="mark" style="animation-delay:0.934s" x="843" y="262" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
+<g transform="rotate(4.7 850.5 269.5)"><rect class="mark" style="animation-delay:0.934s" x="843" y="262" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(4.2 850.5 288.5)"><rect class="mark" style="animation-delay:0.964s" x="843" y="281" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-0.1 850.5 307.5)"><rect class="mark" style="animation-delay:0.994s" x="843" y="300" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-4.8 869.5 193.5)"><rect class="mark" style="animation-delay:0.836s" x="862" y="186" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
@@ -319,10 +319,10 @@ text { font-family: Hand, "Comic Sans MS", cursive; fill: #ece9e4; }
 <g transform="rotate(0.1 888.5 212.5)"><rect class="mark" style="animation-delay:0.888s" x="881" y="205" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(-0.1 888.5 231.5)"><rect class="mark" style="animation-delay:0.918s" x="881" y="224" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(-0.6 888.5 250.5)"><rect class="mark" style="animation-delay:0.948s" x="881" y="243" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(3.1 888.5 269.5)"><rect class="mark" style="animation-delay:0.978s" x="881" y="262" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(3.1 888.5 269.5)"><rect class="mark" style="animation-delay:0.978s" x="881" y="262" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
 <g transform="rotate(-0.7 888.5 288.5)"><rect class="mark" style="animation-delay:1.008s" x="881" y="281" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
-<g transform="rotate(-2.5 888.5 307.5)"><rect class="mark" style="animation-delay:1.038s" x="881" y="300" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
-<g transform="rotate(-1.2 907.5 193.5)"><rect class="mark" style="animation-delay:0.880s" x="900" y="186" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(-2.5 888.5 307.5)"><rect class="mark" style="animation-delay:1.038s" x="881" y="300" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
+<g transform="rotate(-1.2 907.5 193.5)"><rect class="mark" style="animation-delay:0.880s" x="900" y="186" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
 <g transform="rotate(-3.8 907.5 212.5)"><rect class="mark" style="animation-delay:0.910s" x="900" y="205" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
 <g transform="rotate(-1.5 907.5 231.5)"><rect class="mark" style="animation-delay:0.940s" x="900" y="224" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
 <g transform="rotate(-2.3 907.5 250.5)"><rect class="mark" style="animation-delay:0.970s" x="900" y="243" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
@@ -345,10 +345,10 @@ text { font-family: Hand, "Comic Sans MS", cursive; fill: #ece9e4; }
 <g transform="rotate(-3.4 945.5 307.5)"><rect class="mark" style="animation-delay:1.104s" x="938" y="300" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
 <g transform="rotate(-2.0 964.5 193.5)"><rect class="mark" style="animation-delay:0.946s" x="957" y="186" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(3.9 964.5 212.5)"><rect class="mark" style="animation-delay:0.976s" x="957" y="205" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
-<g transform="rotate(-0.4 964.5 231.5)"><rect class="mark" style="animation-delay:1.006s" x="957" y="224" width="15" height="15" rx="3.5" fill="#b8962a"/></g>
+<g transform="rotate(-0.4 964.5 231.5)"><rect class="mark" style="animation-delay:1.006s" x="957" y="224" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(0.7 964.5 250.5)"><rect class="mark" style="animation-delay:1.036s" x="957" y="243" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(2.1 964.5 269.5)"><rect class="mark" style="animation-delay:1.066s" x="957" y="262" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
-<g transform="rotate(-2.7 964.5 288.5)"><rect class="mark" style="animation-delay:1.096s" x="957" y="281" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(-2.7 964.5 288.5)"><rect class="mark" style="animation-delay:1.096s" x="957" y="281" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
 <g transform="rotate(-1.6 964.5 307.5)"><rect class="mark" style="animation-delay:1.126s" x="957" y="300" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(2.3 983.5 193.5)"><rect class="mark" style="animation-delay:0.968s" x="976" y="186" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
 <g transform="rotate(4.4 983.5 212.5)"><rect class="mark" style="animation-delay:0.998s" x="976" y="205" width="15" height="15" rx="3.5" fill="rgba(236,233,228,0.07)"/></g>
@@ -372,7 +372,7 @@ text { font-family: Hand, "Comic Sans MS", cursive; fill: #ece9e4; }
 <g transform="rotate(2.2 1021.5 288.5)"><rect class="mark" style="animation-delay:1.162s" x="1014" y="281" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
 <g transform="rotate(1.5 1021.5 307.5)"><rect class="mark" style="animation-delay:1.192s" x="1014" y="300" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
 <g transform="rotate(3.2 1040.5 193.5)"><rect class="mark" style="animation-delay:1.034s" x="1033" y="186" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
-<g transform="rotate(3.9 1040.5 212.5)"><rect class="mark" style="animation-delay:1.064s" x="1033" y="205" width="15" height="15" rx="3.5" fill="#f08a3a"/></g>
+<g transform="rotate(3.9 1040.5 212.5)"><rect class="mark" style="animation-delay:1.064s" x="1033" y="205" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
 <g transform="rotate(-1.1 1040.5 231.5)"><rect class="mark" style="animation-delay:1.094s" x="1033" y="224" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(2.6 1040.5 250.5)"><rect class="mark" style="animation-delay:1.124s" x="1033" y="243" width="15" height="15" rx="3.5" fill="#5a4f1c"/></g>
 <g transform="rotate(3.7 1040.5 269.5)"><rect class="mark" style="animation-delay:1.154s" x="1033" y="262" width="15" height="15" rx="3.5" fill="#ff5157"/></g>
