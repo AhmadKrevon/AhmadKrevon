@@ -42,11 +42,9 @@ Most of this is in private repos because businesses depend on it. Screenshots an
 
 ### Open source
 
-<a href="https://github.com/Krevon-Studios/Krevon-Station"><img src="assets/work/krevon-station.jpg" width="49%" alt="Krevon Station: a Dynamic Island for Windows, open source"></a>
-<a href="https://github.com/XRomieo/Bussiness-InvoiceGenerator"><img src="assets/work/invoice-generator.jpg" width="49%" alt="Invoice Generator: invoices in the browser with PDF and PNG export"></a>
+<a href="https://github.com/Krevon-Studios/Krevon-Station"><img src="assets/work/krevon-station.jpg" width="100%" alt="Krevon Station: a Dynamic Island for Windows, open source"></a>
 
 - [**Krevon Station**](https://github.com/Krevon-Studios/Krevon-Station): a Dynamic Island for Windows, written in C++.
-- [**Invoice Generator**](https://github.com/XRomieo/Bussiness-InvoiceGenerator): make invoices in your browser and export them as PDF or PNG. [Try it](https://bussiness-invoice-generator.vercel.app).
 - [**GodotHub**](https://github.com/RykoTheDev/GodotHub): 11 merged pull requests to a project launcher for the Godot engine.
 
 ### Games from Krevon Studios
