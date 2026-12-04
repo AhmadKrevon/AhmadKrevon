@@ -3,7 +3,7 @@
   <img src="assets/desk-light.webp" width="100%" alt="My desk on krevonstudios.com: a sticky note saying full-stack and AI engineer, I build software real businesses run on, open to remote roles. A 3D stickman at a desk waves and says: Hi! He builds the software. I just do the typing.">
 </picture>
 
-I'm Ahmad, a full-stack and AI engineer in Lahore. I build software that real businesses run on every day, and I run the servers it lives on.
+I'm Ahmad, a full-stack and AI engineer in Lahore. I build software that real businesses use every day, and I keep it running. I'm also the founder and CEO of [Krevon Studios](https://store.steampowered.com/publisher/krevonstudios), my game studio.
 
 **Open to full-time remote roles.**
 
@@ -14,7 +14,7 @@ I'm Ahmad, a full-stack and AI engineer in Lahore. I build software that real bu
 
 ### Used every day
 
-Most of this lives in private repos, because businesses run on it. The write-ups and screenshots are on [krevonstudios.com/work](https://krevonstudios.com/work).
+Most of this is in private repos because businesses depend on it. Screenshots and write-ups are on [krevonstudios.com/work](https://krevonstudios.com/work).
 
 <a href="https://krevonstudios.com/work/draft-sanctuary"><img src="assets/work/draft-sanctuary.jpg" width="100%" alt="Draft Sanctuary: the back office a Canadian tutoring company runs on"></a>
 
@@ -27,11 +27,11 @@ Most of this lives in private repos, because businesses run on it. The write-ups
 <summary><b>What each one does</b></summary>
 <br>
 
-- [**Draft Sanctuary**](https://krevonstudios.com/work/draft-sanctuary): the back office a Canadian tutoring company runs on. Email, SMS and calls on one record per student, OpenAI drafts the first reply to every lead, Zoom lessons log themselves to timesheets, and Stripe and Bambora payments reconcile on their own.
-- [**LSAT Diagnostics**](https://krevonstudios.com/work/lsat-diagnostics): a quiz platform for LSAT, SAT and MCAT practice tests that turns diagnostics into leads.
-- [**TutorOne websites**](https://krevonstudios.com/work/tutorone): the full websites for TutorOne, LSAT Crunch and TopSATTutors, including 3,439 generated city pages.
-- [**PakSol**](https://krevonstudios.com/work/business-dashboard): the business manager a solar company runs on, covering invoicing, stock with phone barcode scanning, purchases and profit.
-- [**SundarSTEM**](https://krevonstudios.com/work/sundarstem-school): a school website on my own CMS, plus a maths LMS laid out like a game map.
+- [**Draft Sanctuary**](https://krevonstudios.com/work/draft-sanctuary): the back office a Canadian tutoring company uses every day. AI drafts the first reply to every lead.
+- [**LSAT Diagnostics**](https://krevonstudios.com/work/lsat-diagnostics): free LSAT, SAT and MCAT practice tests. Every finished test becomes a lead.
+- [**TutorOne websites**](https://krevonstudios.com/work/tutorone): the full websites of three test-prep brands, with 3,439 city pages.
+- [**PakSol**](https://krevonstudios.com/work/business-dashboard): the business manager a solar company uses instead of spreadsheets.
+- [**SundarSTEM**](https://krevonstudios.com/work/sundarstem-school): a school website on my own CMS, plus a maths platform laid out like a game map.
 
 </details>
 
@@ -45,17 +45,17 @@ Most of this lives in private repos, because businesses run on it. The write-ups
 <a href="https://github.com/Krevon-Studios/Krevon-Station"><img src="assets/work/krevon-station.jpg" width="49%" alt="Krevon Station: a Dynamic Island for Windows, open source"></a>
 <a href="https://github.com/XRomieo/Bussiness-InvoiceGenerator"><img src="assets/work/invoice-generator.jpg" width="49%" alt="Invoice Generator: invoices in the browser with PDF and PNG export"></a>
 
-- [**Krevon Station**](https://github.com/Krevon-Studios/Krevon-Station): a Dynamic Island for Windows, in native C++ (Win32, Direct2D, DirectComposition).
-- [**Invoice Generator**](https://github.com/XRomieo/Bussiness-InvoiceGenerator): invoices in the browser with PDF and PNG export. [Try it](https://bussiness-invoice-generator.vercel.app).
-- [**GodotHub**](https://github.com/RykoTheDev/GodotHub): 11 merged PRs to a Unity Hub-style launcher for Godot (React, TypeScript, Rust, Tauri).
+- [**Krevon Station**](https://github.com/Krevon-Studios/Krevon-Station): a Dynamic Island for Windows, written in C++.
+- [**Invoice Generator**](https://github.com/XRomieo/Bussiness-InvoiceGenerator): make invoices in your browser and export them as PDF or PNG. [Try it](https://bussiness-invoice-generator.vercel.app).
+- [**GodotHub**](https://github.com/RykoTheDev/GodotHub): 11 merged pull requests to a project launcher for the Godot engine.
 
-### Games, under my studio name Krevon Studios
+### Games from Krevon Studios
 
 <a href="https://store.steampowered.com/app/3333410/Abyss_Occult"><img src="assets/work/abyss-occult.jpg" width="32.5%" alt="Abyss Occult: first-person psychological horror, free demo on Steam"></a>
 <a href="https://krevonstudios.com/work/sprint-league"><img src="assets/work/sprint-league.jpg" width="32.5%" alt="Sprint League: a multiplayer browser racer on Poki, 500,000+ player ratings"></a>
 <a href="https://krevonstudios.com/work/chronogate-chaos"><img src="assets/work/chronogate-chaos.jpg" width="32.5%" alt="Chronogate Chaos: won the SOFTEC'24 game jam, made solo in three days"></a>
 
-Abyss Occult is first-person psychological horror in Unity, with a free demo on Steam. Sprint League, built remotely with OnRush Studio (Amsterdam), has 500,000+ player ratings on Poki. Chronogate Chaos won the SOFTEC'24 game jam, made solo in three days.
+Abyss Occult, our first game, is a psychological horror game with a free demo on Steam. I also worked on Sprint League at OnRush Studio, a Poki game with 500,000+ player ratings, and made Chronogate Chaos alone in three days to win the SOFTEC'24 game jam.
 
 ### What I work with
 
