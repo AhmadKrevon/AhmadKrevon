@@ -29,7 +29,7 @@ Most of this is in private repos because businesses depend on it. Screenshots an
 
 - [**Draft Sanctuary**](https://krevonstudios.com/work/draft-sanctuary): the back office a Canadian tutoring company uses every day. AI drafts the first reply to every lead.
 - [**LSAT Diagnostics**](https://krevonstudios.com/work/lsat-diagnostics): free LSAT, SAT and MCAT practice tests. Every finished test becomes a lead.
-- [**TutorOne websites**](https://krevonstudios.com/work/tutorone): the full websites of three test-prep brands, with 3,439 city pages.
+- [**TutorOne websites**](https://krevonstudios.com/work/tutorone): the full websites of three test-prep brands, with 3,427 city pages.
 - [**PakSol**](https://krevonstudios.com/work/business-dashboard): the business manager a solar company uses instead of spreadsheets.
 - [**SundarSTEM**](https://krevonstudios.com/work/sundarstem-school): a school website on my own CMS, plus a maths platform laid out like a game map.
 
