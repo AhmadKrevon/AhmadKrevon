@@ -1,48 +1,74 @@
-## Hi, I'm Ahmad 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/desk-dark.webp">
+  <img src="assets/desk-light.webp" width="100%" alt="My desk on krevonstudios.com: a sticky note saying full-stack and AI engineer, I build software real businesses run on, open to remote roles. A 3D stickman at a desk waves and says: Hi! He builds the software. I just do the typing.">
+</picture>
 
-Full-stack & AI engineer from Lahore, Pakistan. I build and run whole products: Next.js and TypeScript front to back, Postgres, payments, email/SMS/phone integrations, OpenAI features, and the servers they deploy to. I also make games in Unity, PlayCanvas and Phaser.
+I'm Ahmad, a full-stack and AI engineer in Lahore. I build software that real businesses run on every day, and I run the servers it lives on.
 
-**Open to full-time remote roles.** Reach me at [ahmad@krevonstudios.com](mailto:ahmad@krevonstudios.com) or on [LinkedIn](https://www.linkedin.com/in/visuals-developer/).
+**Open to full-time remote roles.**
 
-### What I'm working on
+<a href="mailto:ahmad@krevonstudios.com"><img src="assets/btn-email.png" height="83" alt="Email me"></a>
+<a href="https://www.linkedin.com/in/visuals-developer/"><img src="assets/btn-linkedin.png" height="83" alt="LinkedIn"></a>
+<a href="https://krevonstudios.com/Muhammad-Ahmad-CV.pdf"><img src="assets/btn-cv.png" height="83" alt="CV (PDF)"></a>
+<a href="https://krevonstudios.com"><img src="assets/btn-site.png" height="83" alt="krevonstudios.com"></a>
 
-- **Draft**: the back office of a Canadian tutoring company, used every day by the owner and his tutors. Leads with AI-drafted first replies, email/SMS/call history per student, Zoom lessons that log themselves to tutor timesheets, and Stripe/Bambora payments that reconcile on their own. Next.js 16, Prisma, Postgres, Docker on a VPS under Coolify. *(private)*
-- **Tally Studio**: the pipeline behind a faceless YouTube history channel. Claude researches, writes and storyboards each video; the server draws every frame, voices it and exports 4K video, thumbnails and Shorts on autopilot. *(private)*
-- **[Abyss Occult](https://store.steampowered.com/app/3333410/Abyss_Occult)**: a first-person psychological horror game made in Unity. Free demo on Steam.
+### Used every day
+
+Most of this lives in private repos, because businesses run on it. The write-ups and screenshots are on [krevonstudios.com/work](https://krevonstudios.com/work).
+
+<a href="https://krevonstudios.com/work/draft-sanctuary"><img src="assets/work/draft-sanctuary.jpg" width="100%" alt="Draft Sanctuary: the back office a Canadian tutoring company runs on"></a>
+
+<a href="https://krevonstudios.com/work/lsat-diagnostics"><img src="assets/work/lsat-diagnostics.jpg" width="49%" alt="LSAT Diagnostics: a quiz platform for LSAT, SAT and MCAT practice tests"></a>
+<a href="https://krevonstudios.com/work/tutorone"><img src="assets/work/tutorone.jpg" width="49%" alt="TutorOne websites: the full websites for TutorOne, LSAT Crunch and TopSATTutors"></a>
+<a href="https://krevonstudios.com/work/business-dashboard"><img src="assets/work/business-dashboard.jpg" width="49%" alt="PakSol: the business manager a solar company runs on"></a>
+<a href="https://krevonstudios.com/work/sundarstem-school"><img src="assets/work/sundarstem-school.jpg" width="49%" alt="SundarSTEM: a school website on a custom CMS"></a>
+
+<details>
+<summary><b>What each one does</b></summary>
+<br>
+
+- [**Draft Sanctuary**](https://krevonstudios.com/work/draft-sanctuary): the back office a Canadian tutoring company runs on. Email, SMS and calls on one record per student, OpenAI drafts the first reply to every lead, Zoom lessons log themselves to timesheets, and Stripe and Bambora payments reconcile on their own.
+- [**LSAT Diagnostics**](https://krevonstudios.com/work/lsat-diagnostics): a quiz platform for LSAT, SAT and MCAT practice tests that turns diagnostics into leads.
+- [**TutorOne websites**](https://krevonstudios.com/work/tutorone): the full websites for TutorOne, LSAT Crunch and TopSATTutors, including 3,439 generated city pages.
+- [**PakSol**](https://krevonstudios.com/work/business-dashboard): the business manager a solar company runs on, covering invoicing, stock with phone barcode scanning, purchases and profit.
+- [**SundarSTEM**](https://krevonstudios.com/work/sundarstem-school): a school website on my own CMS, plus a maths LMS laid out like a game map.
+
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
+  <img src="assets/graph-light.svg" width="100%" alt="My contributions over the last year, most of them in private repos.">
+</picture>
 
 ### Open source
 
-| Project | What it is |
-| --- | --- |
-| [Krevon Station](https://github.com/Krevon-Studios/Krevon-Station) | A macOS-style Dynamic Island for Windows, in native C++ (Win32, Direct2D, DirectComposition) |
-| [KrevonScribe](https://github.com/XRomieo/KrevonScribe) | Transcribes mixed English + Arabic audio on a free Kaggle GPU and writes .srt subtitles |
-| [Baseera](https://github.com/XRomieo/Baseera) | AI agent that reconciles conflicting supply-chain data and runs a recovery plan (AISeekho 2026 hackathon) |
-| [GodotHub](https://github.com/RykoTheDev/GodotHub) | 11 merged PRs to a Unity Hub-style launcher for Godot (React/TypeScript + Rust/Tauri) |
-| [Invoice Generator](https://github.com/XRomieo/Bussiness-InvoiceGenerator) | Browser-only invoice maker with PDF/PNG export. [Live](https://bussiness-invoice-generator.vercel.app) |
+<a href="https://github.com/Krevon-Studios/Krevon-Station"><img src="assets/work/krevon-station.jpg" width="49%" alt="Krevon Station: a Dynamic Island for Windows, open source"></a>
+<a href="https://github.com/XRomieo/Bussiness-InvoiceGenerator"><img src="assets/work/invoice-generator.jpg" width="49%" alt="Invoice Generator: invoices in the browser with PDF and PNG export"></a>
 
-### Stack
+- [**Krevon Station**](https://github.com/Krevon-Studios/Krevon-Station): a Dynamic Island for Windows, in native C++ (Win32, Direct2D, DirectComposition).
+- [**Invoice Generator**](https://github.com/XRomieo/Bussiness-InvoiceGenerator): invoices in the browser with PDF and PNG export. [Try it](https://bussiness-invoice-generator.vercel.app).
+- [**GodotHub**](https://github.com/RykoTheDev/GodotHub): 11 merged PRs to a Unity Hub-style launcher for Godot (React, TypeScript, Rust, Tauri).
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![PlayCanvas](https://img.shields.io/badge/PlayCanvas-E05F2C?style=flat-square&logo=playcanvas&logoColor=white)
-![Phaser](https://img.shields.io/badge/Phaser-8A2BE2?style=flat-square)
+### Games, under my studio name Krevon Studios
 
-### Background
+<a href="https://store.steampowered.com/app/3333410/Abyss_Occult"><img src="assets/work/abyss-occult.jpg" width="32.5%" alt="Abyss Occult: first-person psychological horror, free demo on Steam"></a>
+<a href="https://krevonstudios.com/work/sprint-league"><img src="assets/work/sprint-league.jpg" width="32.5%" alt="Sprint League: a multiplayer browser racer on Poki, 500,000+ player ratings"></a>
+<a href="https://krevonstudios.com/work/chronogate-chaos"><img src="assets/work/chronogate-chaos.jpg" width="32.5%" alt="Chronogate Chaos: won the SOFTEC'24 game jam, made solo in three days"></a>
 
-- Remote game developer at OnRush Studio (Amsterdam), building multiplayer browser games in PlayCanvas for Poki: Sprint League (500,000+ player ratings), TexasWorm and Madtown
-- SOFTEC'24 GameJam winner
-- Studio: [krevonstudios.com](https://krevonstudios.com)
+Abyss Occult is first-person psychological horror in Unity, with a free demo on Steam. Sprint League, built remotely with OnRush Studio (Amsterdam), has 500,000+ player ratings on Poki. Chronogate Chaos won the SOFTEC'24 game jam, made solo in three days.
+
+### What I work with
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs%2Creact%2Cnodejs%2Cpython%2Cpostgres%2Cprisma%2Cmysql%2Cdocker%2Ctailwind%2Ccpp%2Cunity&theme=dark&perline=12">
+  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,python,postgres,prisma,mysql,docker,tailwind,cpp,unity&theme=light&perline=12" alt="TypeScript, Next.js, React, Node.js, Python, PostgreSQL, Prisma, MySQL, Docker, Tailwind CSS, C++, Unity">
+</picture>
+
+Plus OpenAI, Stripe, PlayCanvas and Phaser.
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sig-dark.png">
+  <img src="assets/sig-light.png" height="98" alt="M.Ahmad ;)">
+</picture>
