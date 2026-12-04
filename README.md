@@ -8,7 +8,7 @@ I'm Ahmad, a full-stack and AI engineer in Lahore. I build software that real bu
 **Open to full-time remote roles.**
 
 <a href="mailto:ahmad@krevonstudios.com"><img src="assets/btn-email.png" height="83" alt="Email me"></a>
-<a href="https://www.linkedin.com/in/visuals-developer/"><img src="assets/btn-linkedin.png" height="83" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/muhammad-ahmad-krevon/"><img src="assets/btn-linkedin.png" height="83" alt="LinkedIn"></a>
 <a href="https://krevonstudios.com/Muhammad-Ahmad-CV.pdf"><img src="assets/btn-cv.png" height="83" alt="CV (PDF)"></a>
 <a href="https://krevonstudios.com"><img src="assets/btn-site.png" height="83" alt="krevonstudios.com"></a>
 
